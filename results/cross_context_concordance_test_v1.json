@@ -1,0 +1,35 @@
+{
+  "n_joined_genes": 8963,
+  "thresholds": {
+    "fdr": 0.05,
+    "absolute_log2_fold_change": 1.0,
+    "base_mean": 20.0
+  },
+  "active_gene_counts": {
+    "acute": 593,
+    "chronic": 502
+  },
+  "observed_overlap": {
+    "any_direction": 87,
+    "same_direction": 77
+  },
+  "permutation": {
+    "permutations": 10000,
+    "seed": 20261208,
+    "null_any_mean": 33.2674,
+    "null_any_95_percentile": 42.0,
+    "any_enrichment_p": 9.999000099990002e-05,
+    "null_same_mean": 16.6126,
+    "null_same_95_percentile": 23.0,
+    "same_enrichment_p": 9.999000099990002e-05
+  },
+  "spearman": {
+    "all_genes": 0.19569827002465284,
+    "all_genes_bootstrap_95_ci": [
+      0.17475089371454058,
+      0.2177781916736403
+    ],
+    "active_in_either": 0.35267624715621537,
+    "active_in_both": 0.7212765181891084
+  }
+}

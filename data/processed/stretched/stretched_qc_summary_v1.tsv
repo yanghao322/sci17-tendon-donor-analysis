@@ -1,0 +1,11 @@
+condition	filter	cells	donors	donor_counts
+normal	all_barcodes	10215	3	M19N=1615;M30N=2151;M33N=4254
+normal	genes_ge_1400	8114	3	M19N=1386;M30N=1964;M33N=3879
+normal	genes_ge_1400_hashed	7064	3	M19N=1354;M30N=1891;M33N=3819
+normal	genes_ge_1400_hash_ge_0_6	6678	3	M19N=1275;M30N=1695;M33N=3708
+normal	genes_ge_1400_hash_ge_0_7	6091	3	M19N=1169;M30N=1362;M33N=3560
+tendinopathy	all_barcodes	7489	3	M22T=1019;M26T=1835;M33T=2131
+tendinopathy	genes_ge_1400	5914	3	M22T=890;M26T=1666;M33T=1855
+tendinopathy	genes_ge_1400_hashed	4152	3	M22T=843;M26T=1525;M33T=1784
+tendinopathy	genes_ge_1400_hash_ge_0_6	3680	3	M22T=723;M26T=1290;M33T=1667
+tendinopathy	genes_ge_1400_hash_ge_0_7	3000	3	M22T=568;M26T=973;M33T=1459

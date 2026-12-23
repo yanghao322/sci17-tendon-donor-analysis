@@ -1,0 +1,7 @@
+sample_id	condition	dataset	cells	n_genes_median	n_counts_median	pct_mt_median	hash_fraction_median
+N1	normal	CELLxGENE_quadriceps	2553	810.0	1113.0	0.7329842931937173	
+N2	normal	CELLxGENE_quadriceps	535	1201.0	1936.0	0.9887005649717515	
+N3	normal	CELLxGENE_quadriceps	289	796.0	1380.0	0.4797208896641954	
+D1	injury	CELLxGENE_quadriceps	1431	1921.0	3291.0	1.4671814671814671	
+D2	injury	CELLxGENE_quadriceps	344	420.0	562.0	1.0173804286884893	
+D3	injury	CELLxGENE_quadriceps	498	855.5	1192.5	1.4151561714864147	

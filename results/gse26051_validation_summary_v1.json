@@ -1,0 +1,76 @@
+{
+  "dataset": "GSE26051",
+  "design": "23 donor-paired non-lesional versus lesional tendon samples",
+  "expression_scale": "series-matrix intensities transformed to log2(intensity + 1)",
+  "gene_level_test": "two-sided and prespecified one-sided paired t tests across 23 donors",
+  "panel_score_scale": "Gene-wise z-scores calculated from log2(intensity + 1) values across all 46 arrays",
+  "panel_genes": {
+    "POSTN": "up",
+    "SFRP2": "up",
+    "DCBLD2": "up",
+    "FBLN1": "down",
+    "CLU": "down",
+    "COMP": "down",
+    "THBS4": "down"
+  },
+  "n_pairs": 23,
+  "direction_concordant_genes": 5,
+  "direction_concordant_total": 7,
+  "direction_binomial_p_descriptive": 0.2265625,
+  "panel_score_mean_difference": 0.7460998250673879,
+  "panel_score_t_statistic": 2.7607060374306926,
+  "panel_score_pvalue_two_sided": 0.011407214909562879,
+  "panel_score_pvalue_one_sided_expected": 0.005703607454781439,
+  "genes_fdr_below_0_05_two_sided": 2,
+  "genes_fdr_below_0_05_one_sided_expected": 2,
+  "probe_sensitivity": [
+    {
+      "gene": "POSTN",
+      "probe_count": 4,
+      "probe_direction_consistency": 0.75,
+      "median_probe_log2_difference": 1.7438912180152424
+    },
+    {
+      "gene": "SFRP2",
+      "probe_count": 2,
+      "probe_direction_consistency": 0.5,
+      "median_probe_log2_difference": 0.05909288264096667
+    },
+    {
+      "gene": "DCBLD2",
+      "probe_count": 4,
+      "probe_direction_consistency": 0.75,
+      "median_probe_log2_difference": 0.5674297597995959
+    },
+    {
+      "gene": "FBLN1",
+      "probe_count": 5,
+      "probe_direction_consistency": 1.0,
+      "median_probe_log2_difference": -0.41631394419664997
+    },
+    {
+      "gene": "CLU",
+      "probe_count": 4,
+      "probe_direction_consistency": 1.0,
+      "median_probe_log2_difference": -0.2925762345636285
+    },
+    {
+      "gene": "COMP",
+      "probe_count": 1,
+      "probe_direction_consistency": 0.0,
+      "median_probe_log2_difference": 0.1339345370250033
+    },
+    {
+      "gene": "THBS4",
+      "probe_count": 1,
+      "probe_direction_consistency": 1.0,
+      "median_probe_log2_difference": -0.5620386085242634
+    }
+  ],
+  "limitations": [
+    "Microarray platform and analysis pipeline differ from the discovery datasets.",
+    "Non-lesional and lesional samples were not randomized across array batches, and array-order information is insufficient to model this fully.",
+    "The panel validates expression direction in an independent chronic tendinopathy cohort; it does not validate persistence or a shared causal mechanism.",
+    "Only 4 of 23 donor pairs have identical non-lesional and lesional anatomical-site labels; 19 pairs are cross-site."
+  ]
+}

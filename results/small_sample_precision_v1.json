@@ -1,0 +1,26 @@
+{
+  "acute": {
+    "dataset": "acute",
+    "tested_genes": 12394,
+    "donors_per_group": 3,
+    "df": 4,
+    "median_lfc_se": 0.6113695634810896,
+    "median_ci95_half_width_log2": 1.1982843444229356,
+    "p90_ci95_half_width_log2": 1.661710467197005,
+    "median_approximate_mde_log2_80pct_power": 2.299397340070909,
+    "cohen_d_equivalent_for_80pct_power": 3.070892269599019,
+    "approximation": "Normal-theory approximation using reported coefficient SE and df=4; reported as a sensitivity description, not a prospective power calculation."
+  },
+  "chronic": {
+    "dataset": "chronic",
+    "tested_genes": 15070,
+    "donors_per_group": 3,
+    "df": 4,
+    "median_lfc_se": 0.25391295021971666,
+    "median_ci95_half_width_log2": 0.4976693824306446,
+    "p90_ci95_half_width_log2": 1.3081595939950708,
+    "median_approximate_mde_log2_80pct_power": 0.9549817282698808,
+    "cohen_d_equivalent_for_80pct_power": 3.070892269599019,
+    "approximation": "Normal-theory approximation using reported coefficient SE and df=4; reported as a sensitivity description, not a prospective power calculation."
+  }
+}

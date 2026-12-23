@@ -1,0 +1,4 @@
+scenario	n_genes_min	n1_cells	n2_cells	n3_cells	d1_cells	d2_cells	d3_cells	tested_genes	fdr_significant	shared_up	shared_down	acute_only_up	acute_only_down	tendinopathy_only_up	tendinopathy_only_down	direction_opposite	key_gene_classes
+primary	0	2553	535	289	1431	344	498	12394	967	30	47	243	263	216	199	10	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down
+supplementary_genes_ge_500	500	2553	535	289	1431	104	498	12371	834	26	46	194	242	219	201	9	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down
+supplementary_genes_ge_800	800	1310	481	142	1368	19	286	11818	494	12	32	87	137	216	206	5	POSTN=not_tested;SFRP2=shared_up;DCBLD2=chronic_only_up;FBLN1=shared_down;CLU=shared_down;COMP=chronic_only_down;THBS4=chronic_only_down

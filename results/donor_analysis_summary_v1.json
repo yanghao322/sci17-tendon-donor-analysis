@@ -1,0 +1,185 @@
+{
+  "design": {
+    "acute_samples": "3 normal, 3 injury; donor-level pseudobulk",
+    "chronic_samples": "3 normal, 3 stretched tendinopathy; donor-level pseudobulk",
+    "model": "PyDESeq2 negative-binomial, ~condition",
+    "main_classification_threshold": {
+      "fdr": 0.05,
+      "absolute_log2fold_change": 1.0,
+      "base_mean": 20
+    }
+  },
+  "tested_genes": {
+    "acute": 12394,
+    "chronic": 15070,
+    "joined": 8963
+  },
+  "significant_genes": {
+    "acute_fdr_0_05": 967,
+    "chronic_fdr_0_05": 3034
+  },
+  "classification_counts": {
+    "lfc_0.5_fdr_0.05": {
+      "not_classified": 6804,
+      "chronic_only_up": 1032,
+      "chronic_only_down": 534,
+      "acute_only_down": 238,
+      "acute_only_up": 208,
+      "shared_down": 64,
+      "shared_up": 61,
+      "opposite_direction": 22
+    },
+    "lfc_1.0_fdr_0.05": {
+      "not_classified": 7955,
+      "acute_only_down": 263,
+      "acute_only_up": 243,
+      "chronic_only_up": 216,
+      "chronic_only_down": 199,
+      "shared_down": 47,
+      "shared_up": 30,
+      "opposite_direction": 10
+    },
+    "lfc_0.5_fdr_0.1": {
+      "not_classified": 6405,
+      "chronic_only_up": 1133,
+      "chronic_only_down": 655,
+      "acute_only_down": 291,
+      "acute_only_up": 249,
+      "shared_up": 98,
+      "shared_down": 94,
+      "opposite_direction": 38
+    },
+    "lfc_1.0_fdr_0.1": {
+      "not_classified": 7735,
+      "acute_only_down": 339,
+      "acute_only_up": 318,
+      "chronic_only_up": 233,
+      "chronic_only_down": 228,
+      "shared_down": 58,
+      "shared_up": 37,
+      "opposite_direction": 15
+    },
+    "exclude_mt_lfc_1.0_fdr_0.05": {
+      "not_classified": 7953,
+      "acute_only_down": 263,
+      "acute_only_up": 243,
+      "chronic_only_up": 216,
+      "chronic_only_down": 188,
+      "shared_down": 47,
+      "shared_up": 30,
+      "opposite_direction": 10
+    }
+  },
+  "module_comparisons": [
+    {
+      "dataset": "acute",
+      "module": "chondrogenic",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.7168791186554513,
+      "median_control": 0.6087074443020369,
+      "median_difference": -1.3255865629574881,
+      "cliffs_delta": -1.0,
+      "mannwhitney_p": 0.1
+    },
+    {
+      "dataset": "acute",
+      "module": "homeostatic",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.16440895382165216,
+      "median_control": 0.39407465131727787,
+      "median_difference": -0.55848360513893,
+      "cliffs_delta": -1.0,
+      "mannwhitney_p": 0.1
+    },
+    {
+      "dataset": "acute",
+      "module": "immune_matrix",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.42599768049340886,
+      "median_control": -0.17787003733138435,
+      "median_difference": -0.2481276431620245,
+      "cliffs_delta": -0.5555555555555556,
+      "mannwhitney_p": 0.4
+    },
+    {
+      "dataset": "acute",
+      "module": "repair_activated",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": 0.5480882431029881,
+      "median_control": -0.4703194163109158,
+      "median_difference": 1.0184076594139038,
+      "cliffs_delta": 1.0,
+      "mannwhitney_p": 0.1
+    },
+    {
+      "dataset": "acute",
+      "module": "senescence_stress",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.715980419102734,
+      "median_control": 0.20291832312942315,
+      "median_difference": -0.9188987422321572,
+      "cliffs_delta": -1.0,
+      "mannwhitney_p": 0.1
+    },
+    {
+      "dataset": "chronic",
+      "module": "chondrogenic",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": 0.04244091199202423,
+      "median_control": -0.15677420292884656,
+      "median_difference": 0.1992151149208708,
+      "cliffs_delta": 0.33333333333333326,
+      "mannwhitney_p": 0.7
+    },
+    {
+      "dataset": "chronic",
+      "module": "homeostatic",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.7354018175568862,
+      "median_control": 0.5562973300910056,
+      "median_difference": -1.2916991476478916,
+      "cliffs_delta": -0.7777777777777778,
+      "mannwhitney_p": 0.2
+    },
+    {
+      "dataset": "chronic",
+      "module": "immune_matrix",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": -0.26423604310563775,
+      "median_control": -0.3252874168460495,
+      "median_difference": 0.06105137374041175,
+      "cliffs_delta": 0.33333333333333326,
+      "mannwhitney_p": 0.7
+    },
+    {
+      "dataset": "chronic",
+      "module": "repair_activated",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": 0.29774170437461694,
+      "median_control": -0.1923276967150828,
+      "median_difference": 0.49006940108969976,
+      "cliffs_delta": 0.5555555555555556,
+      "mannwhitney_p": 0.4
+    },
+    {
+      "dataset": "chronic",
+      "module": "senescence_stress",
+      "n_case": 3,
+      "n_control": 3,
+      "median_case": 0.636784101304556,
+      "median_control": -0.47842432220923825,
+      "median_difference": 1.1152084235137942,
+      "cliffs_delta": -0.11111111111111116,
+      "mannwhitney_p": 1.0
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+scenario	n_genes_min	hash_fraction_min	normal_cells	tendinopathy_cells	tested_genes	fdr_significant	shared_up	shared_down	acute_only_up	acute_only_down	tendinopathy_only_up	tendinopathy_only_down	direction_opposite	key_gene_classes
+primary	1400	0.5	7064	4152	15070	3034	30	47	243	263	216	199	10	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down
+supplementary_loose	1000	0.4	7877	4473	15150	3155	31	49	242	261	217	201	10	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down
+supplementary_strict_hash	1400	0.6	6678	3680	14949	2761	29	42	244	266	213	187	10	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down
+supplementary_strict_genes	1800	0.5	6748	3862	15041	3158	30	46	243	264	219	210	10	POSTN=shared_up;SFRP2=shared_up;DCBLD2=shared_up;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=shared_down

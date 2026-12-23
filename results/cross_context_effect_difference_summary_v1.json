@@ -1,0 +1,129 @@
+{
+  "n_genes": 8963,
+  "model": "gene-wise difference of log2 fold changes",
+  "standard_error": "sqrt(SE_acute^2 + SE_chronic^2)",
+  "difference_fdr_below_0_05": 411,
+  "difference_fdr_below_0_05_and_absolute_difference_ge_1": 411,
+  "top_differences": [
+    {
+      "gene": "POSTN",
+      "effect_difference_acute_minus_chronic": 7.791624526264302,
+      "fdr": 5.574758735106683e-07,
+      "classification": "shared_up"
+    },
+    {
+      "gene": "TGFBI",
+      "effect_difference_acute_minus_chronic": 6.964855669573476,
+      "fdr": 1.795505784156817e-15,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "LRRC15",
+      "effect_difference_acute_minus_chronic": 6.8775347129475195,
+      "fdr": 2.4310947833545377e-05,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "SLC16A10",
+      "effect_difference_acute_minus_chronic": 6.787619012480288,
+      "fdr": 2.4310947833545377e-05,
+      "classification": "chronic_only_down"
+    },
+    {
+      "gene": "CILP",
+      "effect_difference_acute_minus_chronic": -6.516435395155438,
+      "fdr": 3.07290462590077e-05,
+      "classification": "acute_only_down"
+    },
+    {
+      "gene": "MYOC",
+      "effect_difference_acute_minus_chronic": -6.442482533997685,
+      "fdr": 0.0003833938596140867,
+      "classification": "shared_down"
+    },
+    {
+      "gene": "ADAMTS14",
+      "effect_difference_acute_minus_chronic": 6.22778667271354,
+      "fdr": 2.675440447862755e-07,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "ADAM12",
+      "effect_difference_acute_minus_chronic": 5.882155746378906,
+      "fdr": 4.884907139346345e-11,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "MT1M",
+      "effect_difference_acute_minus_chronic": -5.7142834561476334,
+      "fdr": 0.04918378230745612,
+      "classification": "not_classified"
+    },
+    {
+      "gene": "EPB41L4B",
+      "effect_difference_acute_minus_chronic": -5.277298646109134,
+      "fdr": 0.0005725764341234547,
+      "classification": "not_classified"
+    },
+    {
+      "gene": "TNFRSF11B",
+      "effect_difference_acute_minus_chronic": -5.255463201431917,
+      "fdr": 0.001293274182986495,
+      "classification": "acute_only_down"
+    },
+    {
+      "gene": "COL1A1",
+      "effect_difference_acute_minus_chronic": 5.129550286974711,
+      "fdr": 5.0133475158076206e-15,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "SPARC",
+      "effect_difference_acute_minus_chronic": 5.006316135515313,
+      "fdr": 6.000601820427107e-14,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "RSPO2",
+      "effect_difference_acute_minus_chronic": 4.980904030782059,
+      "fdr": 2.539926634525434e-09,
+      "classification": "opposite_direction"
+    },
+    {
+      "gene": "MAMDC2",
+      "effect_difference_acute_minus_chronic": -4.93099514382022,
+      "fdr": 0.005041893350560025,
+      "classification": "opposite_direction"
+    },
+    {
+      "gene": "CPAMD8",
+      "effect_difference_acute_minus_chronic": -4.88147395759617,
+      "fdr": 6.563766961404292e-05,
+      "classification": "acute_only_down"
+    },
+    {
+      "gene": "RFX8",
+      "effect_difference_acute_minus_chronic": 4.831811991667045,
+      "fdr": 1.3095405497667145e-11,
+      "classification": "acute_only_up"
+    },
+    {
+      "gene": "ST6GALNAC5",
+      "effect_difference_acute_minus_chronic": 4.773406464114227,
+      "fdr": 5.531787837941278e-06,
+      "classification": "chronic_only_down"
+    },
+    {
+      "gene": "BCL2",
+      "effect_difference_acute_minus_chronic": -4.768382907358827,
+      "fdr": 6.44118273313138e-05,
+      "classification": "opposite_direction"
+    },
+    {
+      "gene": "LINC-PINT",
+      "effect_difference_acute_minus_chronic": -4.7582280738790885,
+      "fdr": 0.011559585920977174,
+      "classification": "not_classified"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "combined donor-level concordance table",
+  "n_genes": 8963,
+  "thresholds": {
+    "fdr": 0.05,
+    "absolute_log2_fold_change": 1.0,
+    "base_mean": 20.0
+  },
+  "matched_property": "Mean of within-dataset baseMean percentiles, split into 10 equal-frequency strata",
+  "permutations": 10000,
+  "seed": 20261208,
+  "observed": {
+    "any_direction_overlap": 87,
+    "same_direction_overlap": 77
+  },
+  "matched_null": {
+    "any_direction_mean": 31.1715,
+    "any_direction_95_percentile": 40.0,
+    "any_direction_empirical_p": 9.999000099990002e-05,
+    "same_direction_mean": 15.8426,
+    "same_direction_95_percentile": 22.0,
+    "same_direction_empirical_p": 9.999000099990002e-05
+  },
+  "interpretation": "This sensitivity preserves the marginal chronic active classes within joint expression strata. It tests whether overlap exceeds a null matched to cross-dataset expression rank, not whether the two contexts share a biological mechanism."
+}

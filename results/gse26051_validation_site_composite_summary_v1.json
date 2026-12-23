@@ -1,0 +1,79 @@
+{
+  "dataset": "GSE26051",
+  "site_concordant_pairs": 4,
+  "site_discordant_pairs": 19,
+  "composite_definition": "Mean z-score of POSTN, SFRP2 and DCBLD2 minus the mean z-score of FBLN1, CLU, COMP and THBS4; gene-wise differences were standardized across all 46 arrays.",
+  "composite_results": [
+    {
+      "n_pairs": 23,
+      "mean_score_difference": 0.7460998250673879,
+      "ci95_low": 0.18562134159393484,
+      "ci95_high": 1.306578308540841,
+      "cohens_dz": 0.5756470017786895,
+      "t_statistic": 2.760706037430692,
+      "pvalue_two_sided": 0.011407214909562879,
+      "subset": "all_pairs"
+    },
+    {
+      "n_pairs": 4,
+      "mean_score_difference": 0.5092275960596135,
+      "ci95_low": -1.6952473479331747,
+      "ci95_high": 2.7137025400524015,
+      "cohens_dz": 0.3675681336375677,
+      "t_statistic": 0.7351362672751356,
+      "pvalue_two_sided": 0.5155114186917953,
+      "subset": "site_concordant"
+    },
+    {
+      "n_pairs": 19,
+      "mean_score_difference": 0.7959676627532352,
+      "ci95_low": 0.164177863409262,
+      "ci95_high": 1.4277574620972082,
+      "cohens_dz": 0.6072338195251845,
+      "t_statistic": 2.646870854410495,
+      "pvalue_two_sided": 0.016396938741874565,
+      "subset": "site_discordant"
+    }
+  ],
+  "leave_one_pair_out_range": {
+    "mean_score_difference_min": 0.6042762038126489,
+    "mean_score_difference_max": 0.8360498535741339,
+    "pvalue_two_sided_max": 0.02255519976817175
+  },
+  "leave_one_gene_out_range": {
+    "mean_score_difference_min": 0.5907332896582205,
+    "mean_score_difference_max": 1.0223132550078016,
+    "pvalue_two_sided_max": 0.06605624970766151
+  },
+  "gene_correlation_with_composite_difference": [
+    {
+      "gene": "POSTN",
+      "pearson_r_with_composite_difference": 0.8130258851868097
+    },
+    {
+      "gene": "SFRP2",
+      "pearson_r_with_composite_difference": 0.2833115325196295
+    },
+    {
+      "gene": "DCBLD2",
+      "pearson_r_with_composite_difference": 0.3402940906976985
+    },
+    {
+      "gene": "FBLN1",
+      "pearson_r_with_composite_difference": -0.6947014539251832
+    },
+    {
+      "gene": "CLU",
+      "pearson_r_with_composite_difference": -0.68110531712151
+    },
+    {
+      "gene": "COMP",
+      "pearson_r_with_composite_difference": -0.655814732103947
+    },
+    {
+      "gene": "THBS4",
+      "pearson_r_with_composite_difference": -0.44151342103655616
+    }
+  ],
+  "interpretation": "The all-pair result is the primary descriptive validation. The site-concordant subset is a sensitivity analysis and is not powered for confirmatory inference."
+}

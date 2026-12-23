@@ -1,0 +1,4 @@
+scenario	dropped_normal	dropped_disease	acute_tested_genes	chronic_tested_genes	joined_genes	acute_fdr_significant	chronic_fdr_significant	shared_up	shared_down	acute_only_up	acute_only_down	tendinopathy_only_up	tendinopathy_only_down	direction_opposite	key_gene_classes
+drop_N1_D1	N1	D1	6209	14666	5132	217	1808	12	17	69	60	163	176	3	POSTN=not_tested;SFRP2=not_classified;DCBLD2=chronic_only_up;FBLN1=shared_down;CLU=shared_down;COMP=chronic_only_down;THBS4=chronic_only_down
+drop_N2_D2	N2	D2	9667	14458	7354	524	1593	25	55	96	174	260	244	14	POSTN=not_tested;SFRP2=shared_up;DCBLD2=chronic_only_up;FBLN1=shared_down;CLU=shared_down;COMP=chronic_only_down;THBS4=chronic_only_down
+drop_N3_D3	N3	D3	11951	14237	8606	714	155	10	11	309	183	37	33	0	POSTN=not_tested;SFRP2=shared_up;DCBLD2=not_classified;FBLN1=shared_down;CLU=shared_down;COMP=shared_down;THBS4=acute_only_down
